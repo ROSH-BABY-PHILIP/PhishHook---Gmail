@@ -1,0 +1,42 @@
+[
+  {
+    "date":"Thu, 23 Oct 2025 06:51:07 +0000",
+    "from":"Duolingo <hello@duolingo.com>",
+    "id":"19a0fd5e46246f2d",
+    "subject":"I\u2019ll never give up on you \ud83d\udc9a",
+    "phishing_probability":0.333,
+    "prediction":"legit"
+  },
+  {
+    "date":"Thu, 23 Oct 2025 04:23:44 +0000",
+    "from":"Groww <noreply@groww.in>",
+    "id":"19a0f4efba9c7736",
+    "subject":"SIP: Units allocated",
+    "phishing_probability":0.163,
+    "prediction":"legit"
+  },
+  {
+    "date":"Thu, 23 Oct 2025 04:23:42 +0000",
+    "from":"Groww <noreply@groww.in>",
+    "id":"19a0f4ef547e27a8",
+    "subject":"SIP: Units allocated",
+    "phishing_probability":0.163,
+    "prediction":"legit"
+  },
+  {
+    "date":"Wed, 22 Oct 2025 13:12:36 -0700",
+    "from":"Kaggle <no-reply@kaggle.com>",
+    "id":"19a0d8d535c316c6",
+    "subject":"Competition Launch: PhysioNet - Digitization of ECG Images",
+    "phishing_probability":0.458,
+    "prediction":"phishing"
+  },
+  {
+    "date":"Wed, 22 Oct 2025 12:03:48 -0700",
+    "from":"Facebook friend suggestions <friendsuggestion@facebookmail.com>",
+    "id":"19a0d4eb3f00a446",
+    "subject":"You have a new friend suggestion: Keerthana Shenoy.",
+    "phishing_probability":0.252,
+    "prediction":"legit"
+  }
+]

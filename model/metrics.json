@@ -1,0 +1,10 @@
+{
+  "Logistic Regression": {
+    "Accuracy": 1.0,
+    "ROC-AUC": 1.0
+  },
+  "Random Forest": {
+    "Accuracy": 1.0,
+    "ROC-AUC": 1.0
+  }
+}
